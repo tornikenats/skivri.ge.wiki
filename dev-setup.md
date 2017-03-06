@@ -30,12 +30,26 @@ To activate the Virtual Env run `source env/bin/activate`. You must be within th
 For each sub-project, activate the virtualenv and run `pip install -r requirements.txt`
 This will install all the needed dependencies for each sub project.
 
+####Database model
+The database models are stored in the model folder. It contains a set of [peewee](https://github.com/coleifer/peewee) models.
 
-TODO
+**It must be installed for both sub-projects**
+To install, go to a sub-project, activate the virtualenv and run: `pip install ../model` 
+
 ### Set up MySQL
-### Run Scraper sub-project
-### Run Application sub-project
+Download and install [MySQL](https://dev.mysql.com/downloads/installer/)
 
+### Run Scraper sub-project
+The Scraper is meant to be run as a daemon. For testing purposes you can run it for 2 minutes, then shut it down.
+
+To run it go to the scraper folder, activate the virtualenv and run: `python main.py`
+
+**Ensure MySQL is running with a database called 'NewsAggregator' created**
+TODO
+
+
+### Run Application sub-project
+TODO
 
 
 ##Errors
