@@ -1,3 +1,3 @@
 Welcome to the skivri.ge wiki!
 
-Setting up developer environment: [[setup|dev-setup]]
+Setting up frontend developer environment: [[setup|Setup for frontend developer]]
