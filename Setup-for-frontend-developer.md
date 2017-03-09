@@ -19,4 +19,6 @@ python run.py --nodb --noanalytics
 ```
 
 ### Cached Articles
-To make frontend development easier, --nodb flag is supplied. When this flag is used, articles are loaded from .json files instead of a database connection. There are two json files in the application folder: geo_articles.json and eng_articles.json
+To make frontend development easier, --nodb flag is supplied. 
+
+When this flag is used, articles are loaded from .json files instead of a database connection. There are two json files in the application folder: geo_articles.json and eng_articles.json
