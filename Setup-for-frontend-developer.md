@@ -15,5 +15,5 @@ pip install -r requirements.txt
 
 ###Run front-end
 ```
-python run.py --nodb
+python run.py --nodb --noanalytics
 ```
